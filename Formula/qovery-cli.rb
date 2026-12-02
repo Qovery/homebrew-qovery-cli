@@ -5,20 +5,20 @@
 class QoveryCli < Formula
   desc "Deploy modern application in seconds"
   homepage "https://docs.qovery.com"
-  version "1.189.0"
+  version "1.189.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Qovery/qovery-cli/releases/download/v1.189.0/qovery-cli_1.189.0_darwin_amd64.tar.gz"
-      sha256 "21ef61268b89e08347c4ea427fc22691f7c328765fac11d61c99f1d4048986e5"
+      url "https://github.com/Qovery/qovery-cli/releases/download/v1.189.1/qovery-cli_1.189.1_darwin_amd64.tar.gz"
+      sha256 "41117faa01f3aebb7c97074a48685c11dc28d1ad7034a9405740f9103ad13a9f"
 
       define_method(:install) do
         bin.install "qovery"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Qovery/qovery-cli/releases/download/v1.189.0/qovery-cli_1.189.0_darwin_arm64.tar.gz"
-      sha256 "6f3a930e4f25bd32fd92ba8952d5248758915b55f52e195b1e81a28099cb8bef"
+      url "https://github.com/Qovery/qovery-cli/releases/download/v1.189.1/qovery-cli_1.189.1_darwin_arm64.tar.gz"
+      sha256 "b395b3e2cb4c1114e33cdaafd126211089d9b6c899bf3f3e8ebdac20796e080c"
 
       define_method(:install) do
         bin.install "qovery"
@@ -28,15 +28,15 @@ class QoveryCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Qovery/qovery-cli/releases/download/v1.189.0/qovery-cli_1.189.0_linux_amd64.tar.gz"
-      sha256 "08b8b8bedde0103d9c15df708af17fcaab5c175cdb921f8eb737cf34fb72aba4"
+      url "https://github.com/Qovery/qovery-cli/releases/download/v1.189.1/qovery-cli_1.189.1_linux_amd64.tar.gz"
+      sha256 "702fbb534414017d8e71a46ea74d987ca58a4bffacb2d6a734d0ab65644df8e4"
       define_method(:install) do
         bin.install "qovery"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Qovery/qovery-cli/releases/download/v1.189.0/qovery-cli_1.189.0_linux_arm64.tar.gz"
-      sha256 "68f000b82e7da67013fcf6301803534b1e5d21a7fdfb69e7fe350a7d90d8b133"
+      url "https://github.com/Qovery/qovery-cli/releases/download/v1.189.1/qovery-cli_1.189.1_linux_arm64.tar.gz"
+      sha256 "f3603789ac09022dbb8f2584e1376fb49950ebe4f701375b689bd01ed31f43ac"
       define_method(:install) do
         bin.install "qovery"
       end
